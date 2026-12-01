@@ -3,7 +3,7 @@ layout: post
 title: "Kickstart your migrations - the basics of Migration Engineering in AI-era"
 location: bredex
 speaker: "Merlin Bögershausen"
-date:   2026-06-25 19:00
+date:   2026-12-17 19:00
 categories: event
 organizer: JUG
 author: gerrit
@@ -23,5 +23,5 @@ A large and growing catalog covers a wide range of situations out of the box; be
 This session is a hands-on guided tour through the OpenRewrite features you need for everyday Migration Engineering: how it works, how to bring it into an existing project, and the fundamentals of test-driven recipe development.
 Every example is a migration you are facing right now — upgrading to Java 25, moving to Spring Boot 4, and crossing the Jackson 2-to-3 boundary — so you leave with a dependable, repeatable approach (preparation over improvisation) and practical tips you can apply the next day.
 
-[**Anmeldung auf Eventbrite**](https://www.eventbrite.de/e/kickstart-your-migrations-the-basics-of-migration-engineering-in-ai-era-tickets-1991236773793?aff=oddtdtcreator)
+[**Anmeldung auf Eventbrite**](https://www.eventbrite.de/e/kickstart-your-migrations-the-basics-of-migration-engineering-in-ai-era-tickets-2005707598419?aff=oddtdtcreator)
 
